@@ -6,6 +6,6 @@ public class Main {
 		// TODO Auto-generated method stub
 		String name = "noa";
 		System.out.println(name);
-		
+		System.out.println("hi");		
 	}
 }
